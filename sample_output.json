@@ -1,0 +1,102 @@
+[
+  {
+    "IP CGNAT": "198.51.100.100",
+    "Range TCP": "30000 – 31007",
+    "Ocorrências": 2
+  },
+  {
+    "IP CGNAT": "198.51.100.101",
+    "Range TCP": "31008 – 32015",
+    "Ocorrências": 3
+  },
+  {
+    "IP CGNAT": "198.51.100.102",
+    "Range TCP": "32016 – 33023",
+    "Ocorrências": 6
+  },
+  {
+    "IP CGNAT": "198.51.100.103",
+    "Range TCP": "33024 – 34031",
+    "Ocorrências": 5
+  },
+  {
+    "IP CGNAT": "198.51.100.104",
+    "Range TCP": "34032 – 35039",
+    "Ocorrências": 5
+  },
+  {
+    "IP CGNAT": "198.51.100.105",
+    "Range TCP": "35040 – 36047",
+    "Ocorrências": 3
+  },
+  {
+    "IP CGNAT": "198.51.100.106",
+    "Range TCP": "36048 – 37055",
+    "Ocorrências": 4
+  },
+  {
+    "IP CGNAT": "198.51.100.107",
+    "Range TCP": "37056 – 38063",
+    "Ocorrências": 3
+  },
+  {
+    "IP CGNAT": "198.51.100.108",
+    "Range TCP": "38064 – 39071",
+    "Ocorrências": 7
+  },
+  {
+    "IP CGNAT": "198.51.100.109",
+    "Range TCP": "39072 – 40079",
+    "Ocorrências": 4
+  },
+  {
+    "IP CGNAT": "198.51.100.110",
+    "Range TCP": "40080 – 41087",
+    "Ocorrências": 8
+  },
+  {
+    "IP CGNAT": "198.51.100.111",
+    "Range TCP": "41088 – 42095",
+    "Ocorrências": 593
+  },
+  {
+    "IP CGNAT": "198.51.100.112",
+    "Range TCP": "42096 – 43103",
+    "Ocorrências": 7
+  },
+  {
+    "IP CGNAT": "198.51.100.113",
+    "Range TCP": "43104 – 44111",
+    "Ocorrências": 3
+  },
+  {
+    "IP CGNAT": "198.51.100.114",
+    "Range TCP": "44112 – 45119",
+    "Ocorrências": 4
+  },
+  {
+    "IP CGNAT": "198.51.100.115",
+    "Range TCP": "45120 – 46127",
+    "Ocorrências": 5
+  },
+  {
+    "IP CGNAT": "198.51.100.116",
+    "Range TCP": "46128 – 47135",
+    "Ocorrências": 2
+  },
+  {
+    "IP CGNAT": "198.51.100.117",
+    "Range TCP": "47136 – 48143",
+    "Ocorrências": 6
+  },
+  {
+    "IP CGNAT": "198.51.100.118",
+    "Range TCP": "48144 – 49151",
+    "Ocorrências": 4
+  },
+  {
+    "IP CGNAT": "198.51.100.119",
+    "Range TCP": "49152 – 50159",
+    "Ocorrências": 7
+  }
+]
